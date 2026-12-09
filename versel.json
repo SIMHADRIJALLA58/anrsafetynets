@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "anrsafetynets.vercel.app"
+        }
+      ],
+      "destination": "https://anrsafetynets.in/$1",
+      "permanent": true
+    }
+  ]
+}
